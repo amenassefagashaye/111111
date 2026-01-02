@@ -1,0 +1,12 @@
+{
+  "name": "assefa-bingo-server",
+  "version": "1.0.0",
+  "tasks": {
+    "dev": "deno run --allow-net --allow-read server.js",
+    "start": "deno run --allow-net server.js"
+  },
+  "imports": {},
+  "compilerOptions": {
+    "lib": ["deno.window"]
+  }
+}

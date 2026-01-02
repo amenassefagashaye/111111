@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>አሰፋ ዲጂታል ቢንጎ ጨዋታ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Add this for GitHub Pages routing -->
+    <script>
+      // Single Page Application routing for GitHub Pages
+      if (window.location.hostname.includes('github.io')) {
+        const path = window.location.pathname;
+        if (path.includes('/index.html') || path.endsWith('/')) {
+          // Already on main page
+        } else {
+          // Redirect to main page
+          window.location.href = window.location.origin + window.location.pathname.replace(/\/[^\/]*$/, '/');
+        }
+      }
+    </script>
+</head>
+<body>
+    <!-- Audio Elements -->
+    <audio id="callAudio" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-bell-notification-933.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="winAudio" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-winning-chimes-2015.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Triple Border Container -->
+    <div class="border-container">
+        <div class="main-container">
+            <!-- Color Borders -->
+            <div class="page-border green"></div>
+            <div class="page-border yellow"></div>
+            <div class="page-border red"></div>
+
+            <!-- Page 0: Welcome -->
+            <div class="page-container active" id="page0">
+                <button class="help-circle-btn" onclick="showPage(5)">?</button>
+                
+                <div class="page-content">
+                    <div class="welcome-content">
+                        <div class="game-title amharic-text">አሰፋ ዲጂታል ቢንጎ ጨዋታ</div>
+                        <div style="font-size: 14px; color: #ffd700; margin-bottom: 30px; text-align: center;">
+                            Assefa Gashaye Birhanie Digital Bingo Game (AGBDBG)
+                        </div>
+                        <button class="start-btn-circle" onclick="showPage(1)">
+                            <div style="font-size: 24px;">🎮</div>
+                        </button>
+                        <div class="developer-text amharic-text">አሰፋ ጋሻዬ ብርሃንነህ</div>
+                        <div class="developer-text" style="margin-top: 10px; font-size: 10px;">
+                            Real-Time Multiplayer Version
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Remaining HTML content (same as before) -->
+            <!-- ... (include all your existing HTML) ... -->
+        </div>
+    </div>
+
+    <!-- Modals and notifications -->
+    <!-- ... (include all your existing modals) ... -->
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Your existing initialization code
+            init();
+            
+            // Add connection UI
+            addConnectionUI();
+        });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>አሰፋ ዲጂታል ቢንጎ ጨዋታ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Add this for GitHub Pages routing -->
+    <script>
+      // Single Page Application routing for GitHub Pages
+      if (window.location.hostname.includes('github.io')) {
+        const path = window.location.pathname;
+        if (path.includes('/index.html') || path.endsWith('/')) {
+          // Already on main page
+        } else {
+          // Redirect to main page
+          window.location.href = window.location.origin + window.location.pathname.replace(/\/[^\/]*$/, '/');
+        }
+      }
+    </script>
+</head>
+<body>
+    <!-- Audio Elements -->
+    <audio id="callAudio" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-bell-notification-933.mp3" type="audio/mpeg">
+    </audio>
+    
+    <audio id="winAudio" preload="auto">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-winning-chimes-2015.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Triple Border Container -->
+    <div class="border-container">
+        <div class="main-container">
+            <!-- Color Borders -->
+            <div class="page-border green"></div>
+            <div class="page-border yellow"></div>
+            <div class="page-border red"></div>
+
+            <!-- Page 0: Welcome -->
+            <div class="page-container active" id="page0">
+                <button class="help-circle-btn" onclick="showPage(5)">?</button>
+                
+                <div class="page-content">
+                    <div class="welcome-content">
+                        <div class="game-title amharic-text">አሰፋ ዲጂታል ቢንጎ ጨዋታ</div>
+                        <div style="font-size: 14px; color: #ffd700; margin-bottom: 30px; text-align: center;">
+                            Assefa Gashaye Birhanie Digital Bingo Game (AGBDBG)
+                        </div>
+                        <button class="start-btn-circle" onclick="showPage(1)">
+                            <div style="font-size: 24px;">🎮</div>
+                        </button>
+                        <div class="developer-text amharic-text">አሰፋ ጋሻዬ ብርሃንነህ</div>
+                        <div class="developer-text" style="margin-top: 10px; font-size: 10px;">
+                            Real-Time Multiplayer Version
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Remaining HTML content (same as before) -->
+            <!-- ... (include all your existing HTML) ... -->
+        </div>
+    </div>
+
+    <!-- Modals and notifications -->
+    <!-- ... (include all your existing modals) ... -->
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Your existing initialization code
+            init();
+            
+            // Add connection UI
+            addConnectionUI();
+        });
+    </script>
+</body>
+</html>
